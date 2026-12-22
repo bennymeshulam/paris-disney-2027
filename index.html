@@ -16,6 +16,7 @@
     --clay: #E85D9E;
     --line: #E3DCEC;
     --veg: #4C7A3D;
+    --accent: #3B5BA6;
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -129,7 +130,29 @@
     border-color: var(--forest);
   }
 
-  .day-panel { display: block; margin-bottom: 32px; padding-bottom: 20px; border-bottom: 2px dashed var(--line); }
+  .act-optional {
+    display: inline-block;
+    background: #FCE4EF;
+    color: #A3245F;
+    border: 1px solid var(--clay);
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  #dayTabs {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--paper);
+    padding: 10px 0;
+  }
+
+  a[href^="tel:"] { color: var(--forest); white-space: nowrap; }
+
+  .day-panel { scroll-margin-top: 64px; display: block; margin-bottom: 32px; padding-bottom: 20px; border-bottom: 2px dashed var(--line); }
   .day-panel:last-child { border-bottom: none; }
 
   .day-title {
@@ -338,7 +361,7 @@
 <div class="main-panel active" id="panel-itinerary">
 
   <div class="day-note">
-    📌 תאריכים סופיים לפי הכרטיס בפועל (אל על, אישור YNPRWG): 18-24.3.27 (7 ימים). טיסת הלוך LY323 TLV 09:00→CDG 13:00, טיסת חזור LY222 CDG 16:35→TLV 22:05 (לפי מייל אל על מ-16.12.26, אחרי שינוי שעות; טרמינל 4 ב-CDG לפי הכרטיס). 👨‍👩‍👧‍👦 משפחת גולדפלד: בהלוך טסה בטיסה אחרת, ב-11:00 מנתב"ג; בחזור על אותה טיסה כמוכם (לפי הילה, 17.12.26). 6 לילות: 3 לילות פריז (18-21.3) + 3 לילות יורודיסני (21-24.3).
+    📌 תאריכים סופיים לפי הכרטיס בפועל (אל על, אישור YNPRWG): 18-24.3.27 (7 ימים). טיסת הלוך LY323 TLV 09:00→CDG 13:00, טיסת חזור LY222 CDG 16:35→TLV 22:05 (לפי מייל אל על מ-16.12.26, אחרי שינוי שעות; טרמינל 4 ב-CDG לפי הכרטיס). 👨‍👩‍👧‍👦 משפחת גולדפלד: בהלוך טסה בטיסה אחרת, ב-11:00 מנתב"ג; בחזור על אותה טיסה כמוכם (לפי עדכון שלהם, 17.12.26). 6 לילות: 3 לילות פריז (18-21.3) + 3 לילות יורודיסני (21-24.3).
     <br>🏠 פריז: Transparent Marais, 94 Rue du Temple - Concept (אתם, 1395846972), Tendance (משפחת גולדפלד, 3765175362), Temple (האחיין, 661585383). 🏰 דיסני: Disneyland Hotel (Booking). 🛳️ שיט: GYGMX354XGRW.
     <br>📝 עוד לא הוזמנו: Chez Janou (יום 1) ו-Le Train Bleu (יום 3) - ל-10 אנשים.
   </div>
@@ -374,7 +397,7 @@
     <div class="stop">
       <div class="stop-time">13:00</div>
       <div class="stop-name">נחיתה ב-CDG → הדירות במארה</div>
-      <div class="stop-desc">🛬 לפי הכרטיס של אל על הנחיתה בטרמינל 4. לפי cdgfacile, מ-16.3.2027 הטרמינלים ב-CDG מקבלים מספור חדש (1-7), כך שבשלטים עשוי להופיע מספר אחר; לבדוק באפליקציית אל על / אתר השדה (לא אומת מול מקור רשמי).<br>🚆 רכבת: RER B מתחנת השדה (לפי השלטים "Paris by train"; לבדוק מאיזה טרמינל, לפי המספור החדש) ישיר עד Châtelet-Les Halles, בלי החלפה. משם מטרו 11 תחנה-שתיים ל-Rambuteau / Arts et Métiers, או כ-15 דק' הליכה עם מזוודות (הערכה). סה"כ כ-50-60 דק' (הערכה - מסלול חי בכפתור). כרטיס שדה תעופה לפי מחירון 2026 של Île-de-France Mobilités: €14 מבוגר, €7 מוזל (מגיל 4 ועד יום ההולדת ה-10) - לאמת מחירון 2027.<br>🚕 מונית - איך מקבלים את המחיר הקבוע: (1) אחרי המזוודות הולכים לפי השלטים "Taxis" לתור המסודר מחוץ לטרמינל - מונית רשמית עם שלט "TAXI PARISIEN" על הגג. (2) אומרים לנהג: 94 Rue du Temple, 75003 Paris. זו הגדה הימנית, ולכן המחיר קבוע ומפוקח: <b>€56</b> (לפי service-public.fr, מחירון 2026 - לאמת מחירון 2027). (3) בסוף משלמים €56 ולא יותר - אסור להוסיף תוספות על מזוודות או נוסעים, והמחיר לא משתנה בפקקים. אפשר לשלם באשראי. ⚠️ לא להיענות למי שמציע מונית בתוך הטרמינל - רק מהתור. הזמנה מראש (למשל G7) מוסיפה €4-7 דמי הזמנה. <br>👨‍👩‍👧‍👦 <b>אי אפשר לקחת מונית רגילה ל-5 אנשים</b> - מונית רגילה מסיעה עד 4 נוסעים עם מזוודות. משפחת גולדפלד (5): שתי מוניות, או להזמין מראש מונית ואן גדולה (מחיר - הערכה, לא מאומת). <br>שתי האפשרויות פתוחות: 🚆 הרכבת זולה יותר: לכם €49 (3 כרטיסים מלאים × €14 + כרטיס מוזל €7 לאורן, שעוד לא בן 10; מחירון 2026). 🚕 המונית (€56 לכל המשפחה) נוחה יותר עם מזוודות של שבוע ואחרי השכמה מוקדמת. ב-Châtelet-Les Halles יש מעברים ארוכים - עם מזוודות כדאי לצאת מהתחנה ולהמשיך ברגל או במטרו 11 לפי הכוח. אחרי ביקורת דרכונים ומזוודות, יוצאים מהשדה בסביבות 14:00 ומגיעים לדירה בסביבות 15:00-15:30 (הערכה).</div>
+      <div class="stop-desc">🛬 לפי הכרטיס של אל על הנחיתה בטרמינל 4. מ-16.3.2027 יש ב-CDG מספור חדש (1-7): טרמינל 4 החדש הוא 2B/2D לשעבר (לפי אתר Air France). לא אומת אם הכרטיס כבר לפי המספור החדש - לבדוק באפליקציית אל על.<br>🚆 רכבת: RER B מתחנת השדה (לפי השלטים "Paris by train"; לבדוק מאיזה טרמינל, לפי המספור החדש) ישיר עד Châtelet-Les Halles, בלי החלפה. משם מטרו 11 תחנה-שתיים ל-Rambuteau / Arts et Métiers, או כ-15 דק' הליכה עם מזוודות (הערכה). סה"כ כ-50-60 דק' (הערכה - מסלול חי בכפתור). כרטיס שדה תעופה לפי מחירון 2026 של Île-de-France Mobilités: €14 מבוגר, €7 מוזל (מגיל 4 ועד יום ההולדת ה-10) - לאמת מחירון 2027.<br>🚕 מונית - איך מקבלים את המחיר הקבוע: (1) אחרי המזוודות הולכים לפי השלטים "Taxis" לתור המסודר מחוץ לטרמינל - מונית רשמית עם שלט "TAXI PARISIEN" על הגג. (2) אומרים לנהג: 94 Rue du Temple, 75003 Paris. זו הגדה הימנית, ולכן המחיר קבוע ומפוקח: <b>€56</b> (לפי service-public.fr, מחירון 2026 - לאמת מחירון 2027). (3) בסוף משלמים €56 ולא יותר - אסור להוסיף תוספות על מזוודות או נוסעים, והמחיר לא משתנה בפקקים. אפשר לשלם באשראי. ⚠️ לא להיענות למי שמציע מונית בתוך הטרמינל - רק מהתור. הזמנה מראש (למשל G7) מוסיפה €4-7 דמי הזמנה. <br>👨‍👩‍👧‍👦 <b>אי אפשר לקחת מונית רגילה ל-5 אנשים</b> - מונית רגילה מסיעה עד 4 נוסעים עם מזוודות. משפחת גולדפלד (5): שתי מוניות, או להזמין מראש מונית ואן גדולה (מחיר - הערכה, לא מאומת). <br>שתי האפשרויות פתוחות: 🚆 הרכבת זולה יותר: לכם €49 (3 כרטיסים מלאים × €14 + כרטיס מוזל €7 לבן, שעוד לא בן 10; מחירון 2026). 🚕 המונית (€56 לכל המשפחה) נוחה יותר עם מזוודות של שבוע ואחרי השכמה מוקדמת. ב-Châtelet-Les Halles יש מעברים ארוכים - עם מזוודות כדאי לצאת מהתחנה ולהמשיך ברגל או במטרו 11 לפי הכוח. אחרי ביקורת דרכונים ומזוודות, יוצאים מהשדה בסביבות 14:00 ומגיעים לדירה בסביבות 15:00-15:30 (הערכה).</div>
       <div class="badge-row">
         <span class="stamp">🚆 RER B</span>
         <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Charles+de+Gaulle+Airport&amp;destination=94+Rue+du+Temple+75003+Paris&amp;travelmode=transit" target="_blank">📍 מסלול מלא לדירה</a>
@@ -396,7 +419,7 @@
     <div class="stop">
       <div class="stop-time">15:45-16:30</div>
       <div class="stop-name">🥞 צהריים מאוחרים - Breizh Café</div>
-      <div class="stop-desc">קרפרי ברטונית מוכרת, 109 Rue Vieille du Temple: גלטים מלוחים מכוסמת וקרפים מתוקים - מתאים לילדים. 4.3, 6,935 ביקורות; פתוח כל יום 09:00-23:00, כך שאין בעיה לאכול באמצע אחה"צ; טל' +33 1 42 72 13 77 (לפי Google Maps, נבדק 29.11.26). בטיסה מקבלים ארוחה, כך שזו ארוחה קלה עד הערב. ⚠️ שוק Marché des Enfants Rouges הסמוך סגור מאז שריפה ב-11-12.10.2026 (לפי parisjetaime.com) - לא לתכנן עליו בלי לבדוק שנפתח מחדש.</div>
+      <div class="stop-desc">קרפרי ברטונית מוכרת, 109 Rue Vieille du Temple: גלטים מלוחים מכוסמת וקרפים מתוקים - מתאים לילדים. 4.3, 6,935 ביקורות; פתוח כל יום 09:00-23:00, כך שאין בעיה לאכול באמצע אחה"צ; טל' <a href="tel:+33142721377" dir="ltr">+33 1 42 72 13 77</a> (לפי Google Maps, נבדק 29.11.26). בטיסה מקבלים ארוחה, כך שזו ארוחה קלה עד הערב. ⚠️ שוק Marché des Enfants Rouges הסמוך סגור מאז שריפה ב-11-12.10.2026 (לפי parisjetaime.com) - לא לתכנן עליו בלי לבדוק שנפתח מחדש.</div>
       <div class="badge-row">
         <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Breizh+Caf%C3%A9&amp;query_place_id=ChIJly1xVgFu5kcRoruGNAxdAyY" target="_blank">📍 Breizh Café</a>
       </div>
@@ -414,21 +437,12 @@
       </div>
     </div>
 
-    <div class="stop">
-      <div class="stop-time">17:30-18:15</div>
-      <div class="stop-name">🛍️ Rue des Francs-Bourgeois - רחוב הבוטיקים של המארה</div>
-      <div class="stop-desc">הרחוב יוצא ישר מ-Place des Vosges מערבה, וממשיך בכיוון הדירה - כך שזו גם הדרך חזרה. רחוב צר ויפה עם בוטיקים צרפתיים, חנויות עיצוב ומותגים צרפתיים, בין בתי אחוזה מהמאה ה-17. רוב החנויות פתוחות עד 19:00 בערך (הערכה - לא מאומת). 💡 באמצע הרחוב, בפינת Rue de Sévigné: מוזיאון Carnavalet - היסטוריה של פריז, כניסה חינם לאוסף הקבוע, ג'-א' 10:00-18:00, סגור בשני (לפי paris.fr ו-offi.fr) - שווה להציץ לחצר אם עוברים לפני 17:15 (הקופות נסגרות 45 דק' לפני). משם כ-10 דק' הליכה לדירה.</div>
-      <div class="badge-row">
-        <span class="act-optional">אופציה</span>
-        <a class="map-btn" href="https://maps.google.com/?q=Rue+des+Francs-Bourgeois+Paris" target="_blank">📍 מפה</a>
-        <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Place+des+Vosges+Paris&amp;destination=94+Rue+du+Temple+75003+Paris&amp;travelmode=walking" target="_blank">🚶 דרך הרחוב לדירה</a>
-      </div>
-    </div>
+    <div class="hop">🚶 חזרה לדירה ברגל דרך Rue des Francs-Bourgeois, רחוב הבוטיקים היפה של המארה, כ-15-20 דק' (הערכה). מציצים בחלונות הראווה בדרך, בלי עצירה מתוכננת. מי שרוצה קניות - ממשיך לבד. · <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Place+des+Vosges+Paris&amp;destination=94+Rue+du+Temple+75003+Paris&amp;waypoints=Rue+des+Francs-Bourgeois+Paris&amp;travelmode=walking" target="_blank">מסלול הליכה</a></div>
 
     <div class="stop">
-      <div class="stop-time">18:15-19:15</div>
+      <div class="stop-time">17:50-19:10</div>
       <div class="stop-name">🛏️ מנוחה בדירה + קניות לבוקר</div>
-      <div class="stop-desc">חזרה לדירה, מקלחת ומנוחה לפני הערב. 🛒 ארוחת בוקר לא כלולה בדירות - לקנות כבר היום בסופר/מאפייה מצרכים לבוקר של מחר (יש מטבחון בכל דירה). מאפיות ליד הדירה (לפי Google Maps, נבדק 29.11.26): Ernest &amp; Valentin, 42 Rue Réaumur (4.1, 754 ביקורות; ב'-ו' 07:00-20:00, שבת 07:30-20:00, ראשון 08:00-18:00); Pain de Sucre, 14 Rue Rambuteau (4.3, 973 ביקורות; 08:30-21:00, סגור ג'-ד').</div>
+      <div class="stop-desc">חזרה לדירה, מקלחת ומנוחה לפני הערב. 🛒 מבוגר אחד יוצא לקניות והשאר נחים. ארוחת בוקר לא כלולה בדירות - לקנות כבר היום בסופר/מאפייה מצרכים לבוקר של מחר (יש מטבחון בכל דירה). מאפיות ליד הדירה (לפי Google Maps, נבדק 29.11.26): Ernest &amp; Valentin, 42 Rue Réaumur (4.1, 754 ביקורות; ב'-ו' 07:00-20:00, שבת 07:30-20:00, ראשון 08:00-18:00); Pain de Sucre, 14 Rue Rambuteau (4.3, 973 ביקורות; 08:30-21:00, סגור ג'-ד').</div>
       <div class="badge-row">
         <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ernest+%26+Valentin&amp;query_place_id=ChIJCYzNTwVu5kcROcXZW3Gw1QM" target="_blank">📍 Ernest &amp; Valentin</a>
         <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Pain+de+Sucre&amp;query_place_id=ChIJ1ZYzpBxu5kcRYxjrXreYlVo" target="_blank">📍 Pain de Sucre</a>
@@ -438,7 +452,7 @@
     <div class="stop">
       <div class="stop-time">19:30</div>
       <div class="stop-name">🍽️ ארוחת ערב - Chez Janou (המארה)</div>
-      <div class="stop-desc">Chez Janou, 2 Rue Roger Verlomme (רובע 3): ביסטרו פרובנסלי תוסס, מפורסם במוס השוקולד שמוגש בקערה גדולה לשירות עצמי. ערב 19:00-23:30 - להזמין ל-19:30, אחרי צהריים מאוחרים ומנוחה, ולחזור לישון מוקדם. מחירים לפי Gault&amp;Millau 2026: ראשונות €12, עיקריות €20-24, קינוחים €9. הזמנה בטלפון +33 1 42 72 28 41. דירוג גולשים - לא אומת.<br>🚶 מהדירה ברגל כ-15-20 דק' דרך המארה (הערכה - מסלול בכפתור); אין צורך במטרו. ⏰ נקודת החלטה ב-18:00: אם כולם עייפים - מבטלים בטלפון ואוכלים ליד הדירה. חלופות קרובות לדירה (לפי Google Maps, נבדק 29.11.26): Café Charlot (בראסרי, 38 Rue de Bretagne; 4.2, 3,148 ביקורות; כל יום 08:00-02:00; טל' +33 1 44 54 03 30), Chez Omar (קוסקוס, 47 Rue de Bretagne; 4.0, 1,197 ביקורות; ערב 19:00-23:30; טל' +33 9 86 39 91 14). 👨‍👩‍👧‍👦 עם משפחת גולדפלד ההזמנה היא ל-10. הם מגיעים לדירות בסביבות 17:00-17:30 (הערכה), כך ש-19:30 מתאים גם להם.</div>
+      <div class="stop-desc">Chez Janou, 2 Rue Roger Verlomme (רובע 3): ביסטרו פרובנסלי תוסס, מפורסם במוס השוקולד שמוגש בקערה גדולה לשירות עצמי. ערב 19:00-23:30 - להזמין ל-19:30, אחרי צהריים מאוחרים ומנוחה, ולחזור לישון מוקדם. מחירים לפי Gault&amp;Millau 2026: ראשונות €12, עיקריות €20-24, קינוחים €9. הזמנה בטלפון <a href="tel:+33142722841" dir="ltr">+33 1 42 72 28 41</a>. דירוג גולשים - לא אומת.<br>🚶 מהדירה ברגל כ-15-20 דק' דרך המארה (הערכה - מסלול בכפתור); אין צורך במטרו. ⏰ נקודת החלטה ב-18:00: אם כולם עייפים - מבטלים בטלפון ואוכלים ליד הדירה. חלופות קרובות לדירה (לפי Google Maps, נבדק 29.11.26): Café Charlot (בראסרי, 38 Rue de Bretagne; 4.2, 3,148 ביקורות; כל יום 08:00-02:00; טל' <a href="tel:+33144540330" dir="ltr">+33 1 44 54 03 30</a>), Chez Omar (קוסקוס, 47 Rue de Bretagne; 4.0, 1,197 ביקורות; ערב 19:00-23:30; טל' <a href="tel:+33986399114" dir="ltr">+33 9 86 39 91 14</a>). 👨‍👩‍👧‍👦 עם משפחת גולדפלד ההזמנה היא ל-10. הם מגיעים לדירות בסביבות 17:00-17:30 (הערכה), כך ש-19:30 מתאים גם להם.</div>
       <div class="badge-row">
         <a class="map-btn" href="https://waze.com/ul?q=Chez+Janou+2+Rue+Roger+Verlomme+Paris" target="_blank">🚗 וויז</a>
         <a class="map-btn" href="https://maps.google.com/?q=Chez+Janou+Paris" target="_blank">📍 מפה</a>
@@ -564,7 +578,7 @@
     <div class="stop">
       <div class="stop-time">אחרי השיט</div>
       <div class="stop-name">🍽️ משהו קל ליד הדירה (Rue de Bretagne) <span class="act-optional">אופציה</span></div>
-      <div class="stop-desc">⏰ בדירה בערך ב-21:15 (או כ-21:45 עם טרוקדרו). אם אכלתם ליד המגדל לפני השיט - אפשר לדלג. אם מישהו רעב, חוזרים למארה ואוכלים ברחוב Rue de Bretagne, כמה דקות מהדירה - בלי מסעדות תיירותיות ליד האייפל. פתוחים עד מאוחר (לפי Google Maps, נבדק 29.11.26): Café Charlot (בראסרי פריזאי, 38 Rue de Bretagne; 4.2, 3,148 ביקורות; כל יום 08:00-02:00; טל' +33 1 44 54 03 30), Breizh Café (קרפים, 109 Rue Vieille du Temple; 4.3, 6,935 ביקורות; עד 23:00 - אם לא אכלתם שם ביום 1), Chez Omar (קוסקוס, 47 Rue de Bretagne; 4.0, 1,197 ביקורות; ערב עד 23:30).</div>
+      <div class="stop-desc">⏰ בדירה בערך ב-21:15 (או כ-21:45 עם טרוקדרו). אם אכלתם ליד המגדל לפני השיט - אפשר לדלג. אם מישהו רעב, חוזרים למארה ואוכלים ברחוב Rue de Bretagne, כמה דקות מהדירה - בלי מסעדות תיירותיות ליד האייפל. פתוחים עד מאוחר (לפי Google Maps, נבדק 29.11.26): Café Charlot (בראסרי פריזאי, 38 Rue de Bretagne; 4.2, 3,148 ביקורות; כל יום 08:00-02:00; טל' <a href="tel:+33144540330" dir="ltr">+33 1 44 54 03 30</a>), Breizh Café (קרפים, 109 Rue Vieille du Temple; 4.3, 6,935 ביקורות; עד 23:00 - אם לא אכלתם שם ביום 1), Chez Omar (קוסקוס, 47 Rue de Bretagne; 4.0, 1,197 ביקורות; ערב עד 23:30).</div>
       <div class="badge-row">
         <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+Charlot&amp;query_place_id=ChIJ647DhQZu5kcR4Ss8Lzg3I_Q" target="_blank">📍 Café Charlot</a>
         <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Breizh+Caf%C3%A9&amp;query_place_id=ChIJly1xVgFu5kcRoruGNAxdAyY" target="_blank">📍 Breizh Café</a>
@@ -693,7 +707,7 @@
     <div class="stop">
       <div class="stop-time">צהריים</div>
       <div class="stop-name">Châtelet-Les Halles → Marne-la-Vallée Chessy</div>
-      <div class="stop-desc">RER A ישירות לכיוון Marne-la-Vallée Chessy, בלי החלפות - כ-40-45 דקות (הערכה - מסלול חי בכפתור). צ'ק-אאוט עד 11:00 - יציאה מהדירה בין 10:00 ל-11:00. משפחת גולדפלד בקומה 2 בלי מעלית - להוריד מזוודות לחדר המזוודות ערב קודם. 🚕 מומלץ עם מזוודות (במיוחד לכם, בגלל המעברים הארוכים ב-Châtelet): מונית (G7) או Uber ישירות מהמארה למלון בדיסני - אין מחיר קבוע לדיסני, זמן ומחיר לא אומתו, לבדוק באפליקציה. משפחת גולדפלד (5) - מונית גדולה.</div>
+      <div class="stop-desc">RER A ישירות לכיוון Marne-la-Vallée Chessy, בלי החלפות - כ-40-45 דקות (הערכה - מסלול חי בכפתור). צ'ק-אאוט עד 11:00 - יציאה מהדירה בין 10:00 ל-11:00. משפחת גולדפלד בקומה 2 בלי מעלית - <b>חובה</b> להוריד מזוודות לחדר המזוודות ערב קודם (לתאם עם Marc). 🚕 מומלץ עם מזוודות (במיוחד לכם, בגלל המעברים הארוכים ב-Châtelet): מונית (G7) או Uber ישירות מהמארה למלון בדיסני - אין מחיר קבוע לדיסני, זמן ומחיר לא אומתו, לבדוק באפליקציה. משפחת גולדפלד (5) - מונית גדולה.</div>
       <div class="badge-row">
         <span class="stamp">🚆 RER A</span>
         <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Chatelet-Les+Halles+Paris&amp;destination=Marne-la-Vallee+Chessy+RER+Station&amp;travelmode=transit" target="_blank">📍 מסלול</a>
@@ -748,7 +762,7 @@
     <div class="day-title">יום 5 · שני 22.3.27 · Disneyland Park (יום מלא)</div>
 
     <div class="day-note">
-      📏 עם ילדים בני 9-12 רוב המתקנים פתוחים, אבל כמה רכבות הרים עם מגבלת גובה מינימלית (בד"כ 81-120 ס"מ) - חשוב לבדוק באפליקציה מראש.
+      📏 לבן ה-5 של משפחת גולדפלד יש מסלול מקביל - ראו בראש יום 4. עם ילדים בני 9-13 רוב המתקנים פתוחים, אבל כמה רכבות הרים עם מגבלת גובה מינימלית (בד"כ 81-120 ס"מ) - חשוב לבדוק באפליקציה מראש.
     </div>
 
     <div class="stop">
@@ -791,7 +805,7 @@
     <div class="stop">
       <div class="stop-time">ערב</div>
       <div class="stop-name">🏴‍☠️ ארוחת ערב - Captain Jack's (חלופה ל-Steakhouse) <span class="act-optional">אופציה</span></div>
-      <div class="stop-desc">מסעדה בתוך אטרקציית Pirates of the Caribbean ב-Adventureland: יושבים ליד לגונה בתאורת לילה קריבית, והסירות של המתקן עוברות ליד השולחנות. מטבח קריבי, הרבה דגים ופירות ים. לפי ayther.fr (30.10.26, תפריט יוני 2026): תפריט מבוגר Trésor des Pirates €55 (ראשונה, עיקרית, קינוח, בלי שתייה); תפריט ילדים Moussaillon €30 לגילאי 3-11, כולל שתייה - יערה בת 12 משלמת תפריט מבוגר. משפחה: כ-€195 לפני שתייה (חישוב לפי המחירים האלה). צריך כרטיס פארק. הזמנה באפליקציה או בטלפון +33 1 60 30 40 50; לבקש שולחן ליד הלגונה. 🎂 יום ההולדת של בני יוצא בטיול: לפי Tipper אפשר להזמין מראש עוגת יום הולדת (€35) במסעדה עם שירות לשולחן, ולקבל סיכת יום הולדת חינם בקבלת המלון או ב-City Hall. 🎉 ליערה: לפי Tipper לפעמים אפשר לקבל גם סיכה לחגיגה אחרת ("Celebrating") - לבקש באותו מקום לרגל בת המצווה. מחירים לפי Tipper: €45 מבוגר / €25 ילד - נמוכים מ-ayther.fr, לא ברור מי מעודכן. אפשר להזמין קינוח יום הולדת מראש (€25 לשניים). שעות - באפליקציה. המסעדה בתוך הפארק, אז להזמין שעה לפני מופע הלילה ולא אחריו.</div>
+      <div class="stop-desc">מסעדה בתוך אטרקציית Pirates of the Caribbean ב-Adventureland: יושבים ליד לגונה בתאורת לילה קריבית, והסירות של המתקן עוברות ליד השולחנות. מטבח קריבי, הרבה דגים ופירות ים. לפי ayther.fr (30.10.26, תפריט יוני 2026): תפריט מבוגר Trésor des Pirates €55 (ראשונה, עיקרית, קינוח, בלי שתייה); תפריט ילדים Moussaillon €30 לגילאי 3-11, כולל שתייה - ילדה בת 12 משלמת תפריט מבוגר. משפחה: כ-€195 לפני שתייה (חישוב לפי המחירים האלה). צריך כרטיס פארק. הזמנה באפליקציה או בטלפון <a href="tel:+33160304050" dir="ltr">+33 1 60 30 40 50</a>; לבקש שולחן ליד הלגונה. 🎂 יום ההולדת של אבא יוצא בטיול: לפי Tipper אפשר להזמין מראש עוגת יום הולדת (€35) במסעדה עם שירות לשולחן, ולקבל סיכת יום הולדת חינם בקבלת המלון או ב-City Hall. 🎉 לבת המצווה: לפי Tipper לפעמים אפשר לקבל גם סיכה לחגיגה אחרת ("Celebrating") - לבקש באותו מקום לרגל בת המצווה. מחירים לפי Tipper: €45 מבוגר / €25 ילד - נמוכים מ-ayther.fr, לא ברור מי מעודכן. אפשר להזמין קינוח יום הולדת מראש (€25 לשניים). שעות - באפליקציה. המסעדה בתוך הפארק, אז להזמין שעה לפני מופע הלילה ולא אחריו.</div>
       <div class="badge-row">
         <a class="map-btn" href="https://maps.google.com/?q=Captain+Jack%27s+Restaurant+des+Pirates+Disneyland+Paris" target="_blank">📍 מפה</a>
       </div>
@@ -874,7 +888,7 @@
     <div class="stop">
       <div class="stop-time">12:49-13:00</div>
       <div class="stop-name">🚄 TGV ישיר Chessy → CDG 2 TGV</div>
-      <div class="stop-desc">נסיעה ישירה של 11 דקות, בלי החלפות ובלי RER. השעה 12:49 נלקחה מלוח הזמנים שמופיע היום ב-Omio. ⚠️ לוח הזמנים של 24.3.27 עוד לא פורסם, לכן לבדוק ב-SNCF Connect כשתיפתח המכירה, ולהזמין ל-10 אנשים מראש (המחיר עולה ככל שמתקרבים). מחיר: ב-OUIGO מ-€16 למבוגר ו-€8 לילד (לפי ouigo.com); ב-TGV INOUI כ-€26 בממוצע (לפי Omio - הערכה, לא מאומת למרץ 2027). הרכבת מגיעה לטרמינל 2. אם הטיסה של אל על יוצאת מטרמינל אחר - ממשיכים ב-CDGVAL, הרכבת הפנימית החינמית של השדה (לבדוק את הטרמינל בכרטיס). בשדה כ-13:00, כ-3.5 שעות לפני הטיסה. 🧳 Disney Express (אם נרכש ביום 4) מעביר את המזוודות מהמלון לתחנה. רכבת גיבוי: 11:49 (מגיעה 12:00).</div>
+      <div class="stop-desc">נסיעה ישירה של 11 דקות, בלי החלפות ובלי RER. השעה 12:49 נלקחה מלוח הזמנים שמופיע היום ב-Omio. ⚠️ לוח הזמנים של 24.3.27 עוד לא פורסם, לכן לבדוק ב-SNCF Connect כשתיפתח המכירה, ולהזמין ל-10 אנשים מראש (המחיר עולה ככל שמתקרבים). מחיר: ב-OUIGO מ-€16 למבוגר ו-€8 לילד (לפי ouigo.com); ב-TGV INOUI כ-€26 בממוצע (לפי Omio - הערכה, לא מאומת למרץ 2027). הרכבת מגיעה לתחנת Aéroport CDG 2 TGV. מ-16.3.27 יש מספור חדש, וטרמינל 4 הוא 2B/2D לשעבר (לפי אתר Air France). אם הכרטיס לפי המספור החדש, הטרמינל באותו מתחם של התחנה, וכנראה אין צורך ב-CDGVAL. לוודא את הטרמינל באפליקציית אל על לפני היציאה. בשדה כ-13:00, כ-3.5 שעות לפני הטיסה. 🧳 Disney Express (אם נרכש ביום 4) מעביר את המזוודות מהמלון לתחנה. רכבת גיבוי: 11:49 (מגיעה 12:00).</div>
       <div class="badge-row">
         <span class="stamp">🚄 TGV 12:49</span>
         <a class="map-btn" href="https://www.sncf-connect.com/en-en/" target="_blank">🎟️ SNCF Connect</a>
@@ -932,7 +946,7 @@
     <h3>👤 האחיין</h3>
     <ul>
       <li>טיסות: אותן טיסות כמו המשפחה (LY323 הלוך, LY222 חזור), בהזמנה נפרדת. ✅ שינוי השעות אושר גם אצלו (17.12.26)</li>
-      <li>פריז: Transparent Marais - דירת Marais Temple (25 מ"ר, מיטה 160×200, מטבחון, בלי טלוויזיה, קומה 1), הזמנה 661585383, 18-21.3.27, €620 (€570 + €50 ניקיון), רשומה על שם בני. ✅ ההזמנה הקודמת ב-Adagio (QVBLHJSB) בוטלה ב-6.12.26</li>
+      <li>פריז: Transparent Marais - דירת Marais Temple (25 מ"ר, מיטה 160×200, מטבחון, בלי טלוויזיה, קומה 1), הזמנה 661585383, 18-21.3.27, €620 (€570 + €50 ניקיון). ✅ ההזמנה הקודמת ב-Adagio (QVBLHJSB) בוטלה ב-6.12.26</li>
       <li>דיסני: Disney Hotel Cheyenne, הזמנה רשמית של דיסני 37244241, 21-24.3.27 (3 לילות), חבילה עם כרטיס 4 ימים / 2 פארקים - שולם במלואו. ארוחת בוקר לא כלולה</li>
       <li>Cheyenne נמצא כ-20 דק' הליכה מהפארקים, עם שאטל חינם (לפי דיסני). כאורח מלון דיסני הוא זכאי ל-Extra Magic Time</li>
       <li>הכרטיס שלו ל-4 ימים, כך שהוא יכול להיכנס לפארק גם בבוקר יום 7 (24.3), אם יחזור לפני השאטל לשדה</li>
@@ -946,9 +960,10 @@
       <li>פריז: Transparent Marais - דירת Marais Tendance, הזמנה 3765175362, 18-21.3.27 (3 לילות), €1,220 (€1,170 + €50 ניקיון)</li>
       <li>82 מ"ר בקומה 2 <b>בלי מעלית</b>: חדר עם מיטה 180×200 וחדר רחצה צמוד, חדר עם 2 מיטות יחיד 90×200 וחדר רחצה צמוד, ספה נפתחת 160×200 בסלון; מטבח מלא עם מדיח ומכונת כביסה (לפי אתר Transparent Marais)</li>
       <li>✅ ההזמנה הקודמת ב-Adagio (QVQLFBVV) בוטלה ב-6.12.26</li>
-      <li>להוסיף אותם להזמנות המסעדות (Chez Janou, Le Train Bleu - עכשיו ל-10) ולהזמין להם שיט בנפרד - הכרטיס GYGMX354XGRW הוא רק שלכם</li>
+      <li>להוסיף אותם להזמנות המסעדות (Chez Janou, Le Train Bleu - עכשיו ל-10)</li>
+      <li>⚠️ <b>דחוף: להזמין להם שיט בנפרד</b> ל-19.3.27 בשעה 19:30 - הכרטיס שלכם הוא ל-5 (אתם והאחיין). אם לא יישאר מקום, הקבוצה תתפצל בניצנוץ</li>
       <li>🏰 מצטרפים גם ליורודיסני (21-24.3). מלון וכרטיסים - עוד לא ידוע; לעדכן כשיוזמנו (מלון דיסני = זכאות ל-Extra Magic Time)</li>
-      <li>להוסיף אותם להזמנות המסעדות בדיסני (Captain Jack's, Bistrot Chez Rémy) - עכשיו ל-10 + האחיין</li>
+      <li>להוסיף אותם להזמנות המסעדות בדיסני (Captain Jack's, Bistrot Chez Rémy) - עכשיו ל-10 (כולל האחיין)</li>
       <li>לילד בן 5: מסלול מקביל ומגבלות גובה - ראו בראש יום 4. למדוד גובה בבית לפני הטיול</li>
     </ul>
   </div>
@@ -961,7 +976,7 @@
       <li>✅ 3 ההזמנות ב-Adagio Bercy בוטלו ב-6.12.26 (אישורי ביטול במייל)</li>
       <li>⚠️ ב-17.11.26 ביקשת מקבלת Adagio להזמין את Chez Janou ו-Le Train Bleu - לא נמצאה תשובה במייל. לוודא שלא נשארה הזמנה על שמם לפני שמזמינים ישירות</li>
       <li>🏠 אתם: Transparent Marais - Marais Concept, הזמנה 1395846972, €710</li>
-      <li>📝 להזמין ל-10 אנשים (כשנוח): Chez Janou ליום 1 ב-19:00 (+33 1 42 72 28 41) ו-Le Train Bleu ליום 3 ב-20:00 (TheFork או +33 1 43 43 09 06) - שבת בערב לקבוצה גדולה נגמר מוקדם</li>
+      <li>📝 להזמין ל-10 אנשים: Chez Janou ליום 1 ב-19:30 (<a href="tel:+33142722841" dir="ltr">+33 1 42 72 28 41</a>) ו-Le Train Bleu ליום 3 ב-20:00 (TheFork או <a href="tel:+33143430906" dir="ltr">+33 1 43 43 09 06</a>). לפי מייל מהמסעדה (30.11.26) ההזמנות נפתחות 60 יום מראש: להזמין ב-19.1.27, ולברר תנאי ביטול לקבוצה של 10</li>
       <li>25.2.27: אחרון לביטול חינם של 3 הדירות במארה (21 יום לפי האישור; Marc הסכים בוואטסאפ ל-15 יום, כלומר עד 3.3.27 - לא מופיע באישור)</li>
       <li>~12.3.27 או 18.3.27: חיוב 90% הנותרים בדירות (6 ימים לפני ההגעה לפי עמוד התשלום; באישור ההזמנה כתוב "ביום ההגעה") - לוודא שיש מסגרת באשראי כבר מ-12.3</li>
       <li>16.3.27: חיוב השיט (₪293); 18.3.27 עד 10:00: אחרון לביטול חינם של השיט</li>
@@ -989,7 +1004,7 @@
       <li>תשלום: 10% מקדמה שולמה בהזמנה, 90% קרוב להגעה. לפי Marc אין מסים נוספים (מס העיר כלול)</li>
       <li>ביטול חינם עד 21 יום לפני ההגעה (25.2.27) לפי האישור; Marc כתב בוואטסאפ שמסכים ל-15 יום - לשמור צילום מסך</li>
       <li>⚠️ אין ארוחת בוקר ואין מיזוג (מאוורר וחימום). יש מטבחון/מטבח בכל דירה</li>
-      <li>קשר: Marc, transparentmarais@gmail.com, +33 6 21 20 62 80</li>
+      <li>קשר: Marc, transparentmarais@gmail.com, <a href="tel:+33621206280" dir="ltr">+33 6 21 20 62 80</a></li>
     </ul>
     <div class="badge-row">
       <a class="map-btn" href="https://maps.google.com/?q=94+Rue+du+Temple+75003+Paris" target="_blank">📍 מפה</a>
@@ -1101,7 +1116,7 @@
 
   <div class="stop">
     <div class="stop-name">Chez Janou</div>
-    <div class="stop-desc">2 Rue Roger Verlomme, רובע 3. ביסטרו פרובנסלי (ראטטואיל, דג מוקפץ, גמברי), מוס שוקולד בקערה ענקית לשירות עצמי - שווה לילדים. שעות: כל יום, ערב 19:00-23:30 (שני מקורות); צהריים מ-12:00, עד 14:00 לפי Gault&amp;Millau ועד 15:30 לפי מקור אחר. מחירים לפי Gault&amp;Millau 2026: ראשונות €12, עיקריות €20-24, קינוחים €9. ציון Gault&amp;Millau: 11/20. הזמנה בטלפון +33 1 42 72 28 41 (אומת בשני מקורות). דירוג גולשים: לא אומת.<br>🚇 קרוב לתחנת Chemin Vert (מטרו 8).</div>
+    <div class="stop-desc">2 Rue Roger Verlomme, רובע 3. ביסטרו פרובנסלי (ראטטואיל, דג מוקפץ, גמברי), מוס שוקולד בקערה ענקית לשירות עצמי - שווה לילדים. שעות: כל יום, ערב 19:00-23:30 (שני מקורות); צהריים מ-12:00, עד 14:00 לפי Gault&amp;Millau ועד 15:30 לפי מקור אחר. מחירים לפי Gault&amp;Millau 2026: ראשונות €12, עיקריות €20-24, קינוחים €9. ציון Gault&amp;Millau: 11/20. הזמנה בטלפון <a href="tel:+33142722841" dir="ltr">+33 1 42 72 28 41</a> (אומת בשני מקורות). דירוג גולשים: לא אומת.<br>🚇 קרוב לתחנת Chemin Vert (מטרו 8).</div>
     <div class="badge-row">
       <a class="map-btn" href="https://waze.com/ul?q=Chez+Janou+2+Rue+Roger+Verlomme+Paris" target="_blank">🚗 וויז</a>
       <a class="map-btn" href="https://maps.google.com/?q=Chez+Janou+Paris" target="_blank">📍 מפה</a>
@@ -1113,7 +1128,7 @@
 
   <div class="stop">
     <div class="stop-name">Café Charlot / Breizh Café / Chez Omar</div>
-    <div class="stop-desc">כמה דקות הליכה מהדירות, פתוחים עד מאוחר - נוח אחרי השיט ביום 2 (לפי Google Maps, נבדק 29.11.26): Café Charlot (בראסרי, 38 Rue de Bretagne; 4.2, 3,148 ביקורות; כל יום 08:00-02:00; טל' +33 1 44 54 03 30 - גם לארוחת בוקר), Breizh Café (קרפים, 109 Rue Vieille du Temple; 4.3, 6,935 ביקורות; כל יום 09:00-23:00; טל' +33 1 42 72 13 77), Chez Omar (קוסקוס, 47 Rue de Bretagne; 4.0, 1,197 ביקורות; 12:00-14:30, 19:00-23:30; טל' +33 9 86 39 91 14).</div>
+    <div class="stop-desc">כמה דקות הליכה מהדירות, פתוחים עד מאוחר - נוח אחרי השיט ביום 2 (לפי Google Maps, נבדק 29.11.26): Café Charlot (בראסרי, 38 Rue de Bretagne; 4.2, 3,148 ביקורות; כל יום 08:00-02:00; טל' <a href="tel:+33144540330" dir="ltr">+33 1 44 54 03 30</a> - גם לארוחת בוקר), Breizh Café (קרפים, 109 Rue Vieille du Temple; 4.3, 6,935 ביקורות; כל יום 09:00-23:00; טל' <a href="tel:+33142721377" dir="ltr">+33 1 42 72 13 77</a>), Chez Omar (קוסקוס, 47 Rue de Bretagne; 4.0, 1,197 ביקורות; 12:00-14:30, 19:00-23:30; טל' <a href="tel:+33986399114" dir="ltr">+33 9 86 39 91 14</a>).</div>
     <div class="badge-row">
       <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+Charlot&amp;query_place_id=ChIJ647DhQZu5kcR4Ss8Lzg3I_Q" target="_blank">📍 Café Charlot</a>
       <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Breizh+Caf%C3%A9&amp;query_place_id=ChIJly1xVgFu5kcRoruGNAxdAyY" target="_blank">📍 Breizh Café</a>
@@ -1125,7 +1140,7 @@
 
   <div class="stop">
     <div class="stop-name">מאפיות ליד 94 Rue du Temple</div>
-    <div class="stop-desc">אפשר לקנות ערב קודם ולאכול בדירה (יש מטבחון), במיוחד לפני ימים עם יציאה מוקדמת. לפי Google Maps, נבדק 29.11.26: Ernest &amp; Valentin, 42 Rue Réaumur (4.1, 754 ביקורות; ב'-ו' 07:00-20:00, שבת 07:30-20:00, ראשון 08:00-18:00; טל' +33 1 42 77 77 22); Pain de Sucre, 14 Rue Rambuteau (4.3, 973 ביקורות; 08:30-21:00, סגור ג'-ד'; טל' +33 1 45 74 68 92); Boulangerie Lesaint et Lê, 71 Rue des Archives (4.3, 98 ביקורות - מעט; ב'-ו' 07:00-19:00, סגור בסופ"ש).</div>
+    <div class="stop-desc">אפשר לקנות ערב קודם ולאכול בדירה (יש מטבחון), במיוחד לפני ימים עם יציאה מוקדמת. לפי Google Maps, נבדק 29.11.26: Ernest &amp; Valentin, 42 Rue Réaumur (4.1, 754 ביקורות; ב'-ו' 07:00-20:00, שבת 07:30-20:00, ראשון 08:00-18:00; טל' <a href="tel:+33142777722" dir="ltr">+33 1 42 77 77 22</a>); Pain de Sucre, 14 Rue Rambuteau (4.3, 973 ביקורות; 08:30-21:00, סגור ג'-ד'; טל' <a href="tel:+33145746892" dir="ltr">+33 1 45 74 68 92</a>); Boulangerie Lesaint et Lê, 71 Rue des Archives (4.3, 98 ביקורות - מעט; ב'-ו' 07:00-19:00, סגור בסופ"ש).</div>
     <div class="badge-row">
       <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ernest+%26+Valentin&amp;query_place_id=ChIJCYzNTwVu5kcROcXZW3Gw1QM" target="_blank">📍 Ernest &amp; Valentin</a>
       <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Pain+de+Sucre&amp;query_place_id=ChIJ1ZYzpBxu5kcRYxjrXreYlVo" target="_blank">📍 Pain de Sucre</a>
@@ -1137,7 +1152,7 @@
 
   <div class="stop">
     <div class="stop-name">Le Train Bleu</div>
-    <div class="stop-desc">ברזרי היסטורית ומרשימה ממש בתוך Gare de Lyon (מטרו 1 ישיר מ-Hôtel de Ville, ליד הדירה) - תקרות מצוירות מ-1900, מונומנט לאומי. חוויה "וואו" מושלמת לחגיגת בת המצווה. חובה להזמין מקום מראש - ל-20:00, אחרי מנוחה בדירה. 👨‍👩‍👧‍👦 עם משפחת גולדפלד - ל-10.<br>4 Place Louis Armand. פתוח כל יום 12:00-14:00 ו-19:00-23:30. תפריטים (לפי Gault&amp;Millau 2026): Voyageur €57, Paris Lyon Méditerranée €78, Train Bleu €120 - לא כולל שתייה. יש תפריט ילדים. הזמנה: TheFork או טלפון +33 1 43 43 09 06. הציון של Gault&amp;Millau: 12/20 - המקום נבחר בגלל החוויה והאווירה ולא בגלל הקולינריה. דירוג גולשים - לא אומת.<br>🚇 מהדירה: הליכה ל-Hôtel de Ville ומטרו 1 ישיר ל-Gare de Lyon (3 תחנות), כ-25 דק' מדלת לדלת (הערכה).</div>
+    <div class="stop-desc">ברזרי היסטורית ומרשימה ממש בתוך Gare de Lyon (מטרו 1 ישיר מ-Hôtel de Ville, ליד הדירה) - תקרות מצוירות מ-1900, מונומנט לאומי. חוויה "וואו" מושלמת לחגיגת בת המצווה. חובה להזמין מקום מראש - ל-20:00, אחרי מנוחה בדירה. 👨‍👩‍👧‍👦 עם משפחת גולדפלד - ל-10.<br>4 Place Louis Armand. פתוח כל יום 12:00-14:00 ו-19:00-23:30. תפריטים (לפי Gault&amp;Millau 2026): Voyageur €57, Paris Lyon Méditerranée €78, Train Bleu €120 - לא כולל שתייה. יש תפריט ילדים. הזמנה: TheFork או טלפון <a href="tel:+33143430906" dir="ltr">+33 1 43 43 09 06</a>. הציון של Gault&amp;Millau: 12/20 - המקום נבחר בגלל החוויה והאווירה ולא בגלל הקולינריה. דירוג גולשים - לא אומת.<br>🚇 מהדירה: הליכה ל-Hôtel de Ville ומטרו 1 ישיר ל-Gare de Lyon (3 תחנות), כ-25 דק' מדלת לדלת (הערכה).</div>
     <div class="badge-row">
       <a class="map-btn" href="https://waze.com/ul?q=Le+Train+Bleu+4+Place+Louis+Armand+Paris" target="_blank">🚗 וויז</a>
       <a class="map-btn" href="https://maps.google.com/?q=Le+Train+Bleu+Gare+de+Lyon+Paris" target="_blank">📍 מפה</a>
@@ -1154,34 +1169,34 @@
   <div class="hotel-card">
     <h3>יום 1 (חמישי) - המארה, לפני Chez Janou</h3>
     <ul>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Brigat%27&amp;query_place_id=ChIJtcc54wht5kcR_KzUj-RgS44" target="_blank" style="color:var(--accent)">📍 Brigat&#39;</a> - פטיסרי. 6 Rue du Pas de la Mule, דקת הליכה מ-Chez Janou. 4.7 (1,417 ביקורות). חמישי 07:30-20:00. טל' +33 1 57 40 83 85</li>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=REŸS+-+Glaces+Eternelles&amp;query_place_id=ChIJyy3MiBhv5kcRcwxdblKLf-s" target="_blank" style="color:var(--accent)">📍 REŸS - Glaces Eternelles</a> - גלידה. 4 Rue du Bourg Tibourg. 4.7 (1,579). חמישי 12:30-19:00. טל' +33 1 57 40 60 35</li>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Une+Glace+à+Paris&amp;query_place_id=ChIJH0x20QJu5kcRI9QE1MOadJQ" target="_blank" style="color:var(--accent)">📍 Une Glace à Paris</a> - גלידה. 15 Rue Sainte-Croix de la Bretonnerie. 4.4 (1,067). חמישי 13:00-19:00. טל' +33 1 49 96 98 33</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Brigat%27&amp;query_place_id=ChIJtcc54wht5kcR_KzUj-RgS44" target="_blank" style="color:var(--accent)">📍 Brigat&#39;</a> - פטיסרי. 6 Rue du Pas de la Mule, דקת הליכה מ-Chez Janou. 4.7 (1,417 ביקורות). חמישי 07:30-20:00. טל' <a href="tel:+33157408385" dir="ltr">+33 1 57 40 83 85</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=REŸS+-+Glaces+Eternelles&amp;query_place_id=ChIJyy3MiBhv5kcRcwxdblKLf-s" target="_blank" style="color:var(--accent)">📍 REŸS - Glaces Eternelles</a> - גלידה. 4 Rue du Bourg Tibourg. 4.7 (1,579). חמישי 12:30-19:00. טל' <a href="tel:+33157406035" dir="ltr">+33 1 57 40 60 35</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Une+Glace+à+Paris&amp;query_place_id=ChIJH0x20QJu5kcRI9QE1MOadJQ" target="_blank" style="color:var(--accent)">📍 Une Glace à Paris</a> - גלידה. 15 Rue Sainte-Croix de la Bretonnerie. 4.4 (1,067). חמישי 13:00-19:00. טל' <a href="tel:+33149969833" dir="ltr">+33 1 49 96 98 33</a></li>
     </ul>
   </div>
 
   <div class="hotel-card">
     <h3>יום 2 (שישי) - לובר וטווילרי</h3>
     <ul>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=OH+La+La+C+BON&amp;query_place_id=ChIJXZfJIQhv5kcR0NZVJeN2XJ4" target="_blank" style="color:var(--accent)">📍 OH La La C BON</a> - מאפייה. 178 Rue de Rivoli, מול הלובר. 4.5 (604). שישי 08:30-22:00. טל' +33 6 18 94 10 85</li>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Pierre+Hermé&amp;query_place_id=ChIJcdFgeS1u5kcRQx_5AwD2hSw" target="_blank" style="color:var(--accent)">📍 Pierre Hermé</a> - מקרונים. 4 Rue Cambon, ליד הטווילרי. 4.4 (961). שישי 10:00-20:00. טל' +33 1 57 97 82 65</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=OH+La+La+C+BON&amp;query_place_id=ChIJXZfJIQhv5kcR0NZVJeN2XJ4" target="_blank" style="color:var(--accent)">📍 OH La La C BON</a> - מאפייה. 178 Rue de Rivoli, מול הלובר. 4.5 (604). שישי 08:30-22:00. טל' <a href="tel:+33618941085" dir="ltr">+33 6 18 94 10 85</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Pierre+Hermé&amp;query_place_id=ChIJcdFgeS1u5kcRQx_5AwD2hSw" target="_blank" style="color:var(--accent)">📍 Pierre Hermé</a> - מקרונים. 4 Rue Cambon, ליד הטווילרי. 4.4 (961). שישי 10:00-20:00. טל' <a href="tel:+33157978265" dir="ltr">+33 1 57 97 82 65</a></li>
     </ul>
   </div>
 
   <div class="hotel-card">
     <h3>יום 2 (שישי) - אייפל ורציף השיט</h3>
     <ul>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Pâtisserie+Matthieu+Pauline&amp;query_place_id=ChIJ55hoBgBv5kcRd5GS338HYJ8" target="_blank" style="color:var(--accent)">📍 La Pâtisserie Matthieu Pauline</a> - פטיסרי קטן. 24 Rue Cler. 4.9 (112 ביקורות - מעט). שישי 08:00-19:30. טל' +33 1 42 73 18 92</li>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Boulangerie+Maison+Bergeron&amp;query_place_id=ChIJu6GFod9v5kcRr7mQ8je2FRE" target="_blank" style="color:var(--accent)">📍 Boulangerie Maison Bergeron</a> - מאפייה. 112 Rue Saint-Dominique. 4.5 (1,805). שישי 07:00-20:15. טל' +33 1 45 51 31 01</li>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Glaces+Moustache&amp;query_place_id=ChIJ_3DSSehv5kcRA68ejc53ygo" target="_blank" style="color:var(--accent)">📍 Glaces Moustache</a> - גלידה. 44 Av. de la Bourdonnais, בין המגדל לרציף השיט. 4.6 (523). שישי 12:00-20:30. טל' +33 6 31 95 86 99</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Pâtisserie+Matthieu+Pauline&amp;query_place_id=ChIJ55hoBgBv5kcRd5GS338HYJ8" target="_blank" style="color:var(--accent)">📍 La Pâtisserie Matthieu Pauline</a> - פטיסרי קטן. 24 Rue Cler. 4.9 (112 ביקורות - מעט). שישי 08:00-19:30. טל' <a href="tel:+33142731892" dir="ltr">+33 1 42 73 18 92</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Boulangerie+Maison+Bergeron&amp;query_place_id=ChIJu6GFod9v5kcRr7mQ8je2FRE" target="_blank" style="color:var(--accent)">📍 Boulangerie Maison Bergeron</a> - מאפייה. 112 Rue Saint-Dominique. 4.5 (1,805). שישי 07:00-20:15. טל' <a href="tel:+33145513101" dir="ltr">+33 1 45 51 31 01</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Glaces+Moustache&amp;query_place_id=ChIJ_3DSSehv5kcRA68ejc53ygo" target="_blank" style="color:var(--accent)">📍 Glaces Moustache</a> - גלידה. 44 Av. de la Bourdonnais, בין המגדל לרציף השיט. 4.6 (523). שישי 12:00-20:30. טל' <a href="tel:+33631958699" dir="ltr">+33 6 31 95 86 99</a></li>
     </ul>
   </div>
 
   <div class="hotel-card">
     <h3>יום 3 (שבת) - מונמארטר</h3>
     <ul>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Grenier+%C3%A0+Pain+Abbesses&amp;query_place_id=ChIJdegQakVu5kcRSFyBLbgk7DU" target="_blank" style="color:var(--accent)">📍 Le Grenier à Pain Abbesses</a> - מאפייה עטורת פרסים. 38 Rue des Abbesses. 4.4 (1,452). שבת 07:00-19:30, סגור בשלישי. טל' +33 1 46 06 41 81</li>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Maison+Aleph&amp;query_place_id=ChIJ4zq2T35v5kcRc2__Y1J6L8U" target="_blank" style="color:var(--accent)">📍 Maison Aleph</a> - פטיסרי צרפתי-מזרחי. 63 Rue des Abbesses. 4.7 (431). שבת 10:00-20:00. טל' +33 9 87 31 09 10</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Grenier+%C3%A0+Pain+Abbesses&amp;query_place_id=ChIJdegQakVu5kcRSFyBLbgk7DU" target="_blank" style="color:var(--accent)">📍 Le Grenier à Pain Abbesses</a> - מאפייה עטורת פרסים. 38 Rue des Abbesses. 4.4 (1,452). שבת 07:00-19:30, סגור בשלישי. טל' <a href="tel:+33146064181" dir="ltr">+33 1 46 06 41 81</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Maison+Aleph&amp;query_place_id=ChIJ4zq2T35v5kcRc2__Y1J6L8U" target="_blank" style="color:var(--accent)">📍 Maison Aleph</a> - פטיסרי צרפתי-מזרחי. 63 Rue des Abbesses. 4.7 (431). שבת 10:00-20:00. טל' <a href="tel:+33987310910" dir="ltr">+33 9 87 31 09 10</a></li>
       <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Pain+Pain&amp;query_place_id=ChIJW3sVZkRu5kcRwB-UzWtAFU4" target="_blank" style="color:var(--accent)">📍 Pain Pain</a> - מאפייה. 88 Rue des Martyrs. 4.4 (2,515). שבת 07:30-19:30</li>
     </ul>
     <p style="font-size:13px;color:var(--ink-soft)">לפי Google Maps, נבדק 29.11.26.</p>
@@ -1190,9 +1205,9 @@
   <div class="hotel-card">
     <h3>אם בכל זאת נוסעים לוורסאי - בעיר ליד הארמון</h3>
     <ul>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Les+pâtisseries+du+Roy&amp;query_place_id=ChIJBXJDrC995kcR2a9HROqcIuc" target="_blank" style="color:var(--accent)">📍 Les pâtisseries du Roy</a> - פטיסרי וסלון תה. 8 Rue de la Paroisse. 4.8 (314). שבת 09:00-19:00. טל' +33 9 82 65 63 34</li>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Les+Petites+Duchesses+de+Gantet&amp;query_place_id=ChIJbWieM0V95kcRzQv5H5mWxDY" target="_blank" style="color:var(--accent)">📍 Les Petites Duchesses de Gantet</a> - פטיסרי בשוק Notre-Dame. 4.8 (53 ביקורות - מעט). שבת 08:30-19:00. טל' +33 6 09 11 98 38</li>
-      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Maison+La+Varenne&amp;query_place_id=ChIJd-gi37B95kcRIMVWTXDb9d8" target="_blank" style="color:var(--accent)">📍 Maison La Varenne</a> - פטיסרי. 9 Rue des 2 Portes. 4.6 (240). שבת 10:00-19:30. טל' +33 1 39 54 35 18</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Les+pâtisseries+du+Roy&amp;query_place_id=ChIJBXJDrC995kcR2a9HROqcIuc" target="_blank" style="color:var(--accent)">📍 Les pâtisseries du Roy</a> - פטיסרי וסלון תה. 8 Rue de la Paroisse. 4.8 (314). שבת 09:00-19:00. טל' <a href="tel:+33982656334" dir="ltr">+33 9 82 65 63 34</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Les+Petites+Duchesses+de+Gantet&amp;query_place_id=ChIJbWieM0V95kcRzQv5H5mWxDY" target="_blank" style="color:var(--accent)">📍 Les Petites Duchesses de Gantet</a> - פטיסרי בשוק Notre-Dame. 4.8 (53 ביקורות - מעט). שבת 08:30-19:00. טל' <a href="tel:+33609119838" dir="ltr">+33 6 09 11 98 38</a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Maison+La+Varenne&amp;query_place_id=ChIJd-gi37B95kcRIMVWTXDb9d8" target="_blank" style="color:var(--accent)">📍 Maison La Varenne</a> - פטיסרי. 9 Rue des 2 Portes. 4.6 (240). שבת 10:00-19:30. טל' <a href="tel:+33139543518" dir="ltr">+33 1 39 54 35 18</a></li>
     </ul>
   </div>
 
@@ -1461,7 +1476,7 @@
     <ul>
       <li>זכאות: אישור נכות <b>מקורי ופיזי (לא דיגיטלי)</b> מהרשימה שמוצגת בטופס הבקשה לפי מדינה, יחד עם תעודה מזהה</li>
       <li><b>הנחה 25%</b> בכרטיסי כניסה, בהזמנות נפרדות של עד 2 כרטיסים (בעל הכרטיס + מלווה). הכרטיסים שלנו כבר הוזמנו (ראו "הערות חשובות" בטאב טיול)</li>
-      <li><b>כרטיס Priority</b> - גישה מועדפת (לא מיידית) למתקנים, מופעים, מפגשי דמויות וקופות; לפי מדריך Tipper: עד 4 מלווים במתקנים ובמופעים סגורים, ועד 2 במצעדים ובמופעי חוץ - כלומר עם שני כרטיסים כל המשפחה מכוסה; כולל אזור צפייה שמור במצעדים ועדיפות במסעדות השירות המהיר</li>
+      <li><b>כרטיס Priority</b> - גישה מועדפת (לא מיידית) למתקנים, מופעים, מפגשי דמויות וקופות; לפי מדריך Tipper: עד 4 מלווים במתקנים ובמופעים סגורים, ועד 2 במצעדים ובמופעי חוץ - כלומר שני כרטיסים מכסים 10 אנשים במתקנים (בדיוק כל הקבוצה), אבל רק 6 במצעדים - שם הקבוצה תתפצל. לאמת מול דיסני; כולל אזור צפייה שמור במצעדים ועדיפות במסעדות השירות המהיר</li>
       <li>מפגשי דמויות - אפשר לקבל חלון זמן ללא תור (רק כשאין תור וירטואלי למפגש)</li>
       <li>טופס בקשה לכרטיס Priority ממלאים באתר הרשמי <b>עד חודש לפני הביקור (סביב 21.2.27)</b>: מציינים תאריך, עונים על שאלות עצמאות, מעלים תמונת פספורט דיגיטלית לכל בעל כרטיס. הכרטיס תקף 6 ימים, ונדרשת בקשה נפרדת לכל אחד</li>
       <li>איסוף: לפי האתר הרשמי בקופות הכרטיסים של הפארק, ולפי Tipper אורחי מלונות דיסני יכולים לאסוף גם בקבלת המלון - עם האישור המקורי ותעודה מזהה. Tipper ממליץ לשלוח את הבקשה לפחות שבוע לפני. בלי אישור תקף משלמים את ההפרש עד מחיר כרטיס רגיל</li>
@@ -1594,6 +1609,23 @@
       document.getElementById('panel-' + btn.dataset.main).classList.add('active');
     });
   });
+
+  const dayLinks = [...document.querySelectorAll('#dayTabs .tab-btn')];
+  const dayPanels = dayLinks.map(a => document.querySelector(a.getAttribute('href')));
+  let currentDay = -1;
+  function markDay() {
+    if (!dayPanels[0].offsetParent) return;
+    let n = 0;
+    dayPanels.forEach((d, k) => { if (d.getBoundingClientRect().top <= 90) n = k; });
+    if (n === currentDay) return;
+    currentDay = n;
+    dayLinks.forEach((a, k) => a.classList.toggle('active', k === n));
+    const bar = document.getElementById('dayTabs');
+    const b = bar.getBoundingClientRect(), t = dayLinks[n].getBoundingClientRect();
+    bar.scrollLeft += (t.left + t.width / 2) - (b.left + b.width / 2);
+  }
+  window.addEventListener('scroll', markDay, { passive: true });
+  markDay();
 </script>
 
 </body>
