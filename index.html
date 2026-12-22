@@ -1607,6 +1607,7 @@
       document.querySelectorAll('.main-panel').forEach(p => p.classList.remove('active'));
       btn.classList.add('active');
       document.getElementById('panel-' + btn.dataset.main).classList.add('active');
+      if (btn.dataset.main === 'itinerary') markDay();
     });
   });
 
